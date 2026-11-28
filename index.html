@@ -492,7 +492,7 @@ function renderResults(conditions,otherText,family,symptoms,mental,mentalSymptom
   if(symptoms.includes('fatiga'))ex+=" Ayuda a aumentar energía.";
   h+=`<section class="panel menu adv"><div class="mh">Consejos Adicionales para tu Salud 💡</div><div class="as"><h4>Sueño Adecuado 😴</h4><p>${sl}</p></div><div class="as"><h4>Manejo del Estrés 🧘</h4><p>${st}</p></div><div class="as"><h4>Consumo de Agua 💧</h4><p>${wa}</p></div><div class="as"><h4>Ejercicios en Casa 🏋️‍♂️</h4><p>${ex}</p></div></section>
   <div class="disc">Nota Legal: Esta información se genera automáticamente basada en sus respuestas y referencias bibliográficas públicas. No sustituye el consejo de un médico.</div>
-  <div class="acts"><button type="button" class="btn b1" id="copyBtn">Copiar Informe</button><button type="button" class="btn b2" id="waBtn">Enviar por WhatsApp</button><button type="button" class="btn b3" id="newBtn">Nuevo Análisis</button><a class="btn b4" href="${CONSULTA}" target="_blank" rel="noopener noreferrer">CONSULTA PERSONAL</a></div>`;
+  <div class="acts"><button type="button" class="btn b1" id="copyBtn">Copiar Informe</button><button type="button" class="btn b2" id="waBtn">Enviar por WhatsApp</button><button type="button" class="btn b3" id="newBtn">Nuevo Análisis</button></div>`;
   $('res').innerHTML=h;
   $('copyBtn').onclick=copyResults;$('waBtn').onclick=shareWA;$('newBtn').onclick=()=>location.reload();
   scrollTo({top:0,behavior:reduce?'auto':'smooth'});
